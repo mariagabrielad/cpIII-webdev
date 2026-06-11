@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Cantoras Favoritas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-container" class="container">
+        <h2>Login</h2>
+        <form id="login-form" onsubmit="event.preventDefault(); executarLogin();">
+            <div class="input-group">
+                <label for="usuario">Usuário:</label>
+                <input type="text" id="usuario" placeholder="Digite o usuário">
+            </div>
+            <div class="input-group">
+                <label for="senha">Senha:</label>
+                <input type="password" id="senha" placeholder="Digite a senha">
+            </div>
+            <button type="submit">Entrar</button>
+        </form>
+        <p id="erro-login" class="mensagem-erro"></p>
+    </div>
+
+    <div id="app-container" class="container hidden">
+        <header>
+            <h2>Minhas Cantoras Favoritas</h2>
+            <button onclick="executarLogout()" class="btn-logout">Sair</button>
+        </header>
+
+        <div class="cadastro-box">
+            <input type="text" id="nome-cantora" placeholder="Nome da cantora">
+            <div class="botoes-cadastro">
+                <button onclick="adicionarNoInicio()">Adicionar no Início</button>
+                <button onclick="adicionarNoFinal()">Adicionar no Final</button>
+            </div>
+            <p id="erro-cadastro" class="mensagem-erro"></p>
+        </div>
+
+        <ul id="lista-cantoras"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

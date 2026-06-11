@@ -1,0 +1,176 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Tipografia e Mensagens */
+h2 {
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.mensagem-erro {
+    color: #dc3545;
+    font-size: 14px;
+    margin-top: 10px;
+    text-align: center;
+    min-height: 20px;
+}
+
+/* Formulários e Inputs */
+.input-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #666;
+    font-weight: 500;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input:focus {
+    border-color: #007bff;
+}
+
+/* Botões */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+header h2 {
+    margin-bottom: 0;
+    font-size: 20px;
+}
+
+.btn-logout {
+    width: auto;
+    padding: 6px 12px;
+    background-color: #6c757d;
+    font-size: 14px;
+}
+
+.btn-logout:hover {
+    background-color: #5a6268;
+}
+
+.cadastro-box {
+    margin-bottom: 25px;
+}
+
+.botoes-cadastro {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+/* Estilização da Lista */
+#lista-cantoras {
+    list-style: none;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+#lista-cantoras li {
+    background-color: #f8f9fa;
+    padding: 12px;
+    border: 1px solid #e9ecef;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nome-item {
+    font-weight: 500;
+    color: #333;
+    word-break: break-all;
+    padding-right: 10px;
+}
+
+.acoes {
+    display: flex;
+    gap: 5px;
+}
+
+.btn-editar, .btn-remover {
+    width: auto;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.btn-editar {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.btn-editar:hover {
+    background-color: #e0a900;
+}
+
+.btn-remover {
+    background-color: #dc3545;
+}
+
+.btn-remover:hover {
+    background-color: #bd2130;
+}
